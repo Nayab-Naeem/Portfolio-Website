@@ -1,7 +1,7 @@
 // Initialize Typed.js
         document.addEventListener('DOMContentLoaded', function() {
             var typed = new Typed('.typed-text', {
-                strings: ["Web Developer", "Problem Solver", "AI Enthausiast", "CS Student"],
+                strings: ["AI Application Developer", "Full-Stack Developer", "React & Next.js", "AI Integration"],
                 typeSpeed: 70,
                 backSpeed: 50,
                 loop: true
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Stat counters — runs after full page load (images etc.)
 window.addEventListener('load', () => {
-  [{id:'s1', val:8}, {id:'s2', val:50}, {id:'s3', val:400}].forEach(({id, val}) => {
+  [{id:'s1', val:6}, {id:'s2', val:50}, {id:'s3', val:400}].forEach(({id, val}) => {
     let cur = 0;
     const step = val / 50;
     const el = document.getElementById(id);
